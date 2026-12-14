@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/tribunal_trf6_certidao_proc-mcp",
+  "title": "Tribunal TRF6: Certidão Judicial Cível, Criminal e Eleitoral",
+  "description": "Tribunal TRF6: Certificate Judicial Cível, Criminal e Eleitoral, official-source lookup. Platform-ho",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/tribunal_trf6_certidao_proc-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_tribunal_trf6_certidao_proc"
+    }
+  ]
+}
